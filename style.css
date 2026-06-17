@@ -1,0 +1,211 @@
+
+/* AQUI SE HARA EL DECORADO DE LA PAGINA. NO MOVER ABSOLUTAMENTE PARA NADA ESTO */
+
+
+body{ /*-- Color de fondo de la pagina --*/
+
+background-color: #b7a087;
+}
+
+
+body{ /* Tipo de letra general */
+
+    font-family: "Time New Roman", serif;
+
+}
+
+.menu{ /* Estilos del menu */
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    
+}
+
+.menu p{ /* Color y elementos */
+      cursor: pointer;
+    padding: 10px;
+    border: 3px solid #9b7d61;
+    border-radius: 999px;
+     background-color: #9b7d61;
+   
+}
+
+
+.seccion{ /* no recuerdo esto pero no quiero moverle */
+    display: none;
+    margin: 30px;
+}
+
+.activa{
+    display: block;
+}
+
+p{ /* Color de los parrafos */
+    color: #825a3c;
+}
+
+.menu p{ /* Color de los elementos del menu */
+    color: #caac86;
+}
+
+.titulo{ /* Estilo del titulo */
+text-align: center;
+    color: #efd7cf;
+    font-size: 60px;
+    font-family: "Georgia", serif;
+    padding: 10px;
+    border: 3px solid #ddbaae;
+    border-radius: 999px;
+    background-color: #ddbaae;
+    border:4px dashed #ac5b67;  
+
+}
+
+.dato1{ /* OVALO DE INCIO*/
+
+    background-color:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    width:500px;
+}
+
+.dato1{ /* COLOR Y ELEMENTOS DEL APARTADO DE INICIO */
+border:4px dashed #ac5b67; 
+}
+
+
+
+.dato3{ /* OVALO DE ARTE DIGITAL*/
+
+    background-color:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    width:500px;
+}
+
+.dato3{ /* COLOR Y ELEMENTOS DEL APARTADO DE ARTE DIGITAL */
+border:4px dashed #ac5b67; }
+
+
+
+
+
+.dato4{ /* OVALO DE VIDEOJUEGOS Y EL ARTE*/
+
+    background-color:white;
+
+    padding:20px;
+
+    border-radius:20px;
+
+    width:500px;
+}
+
+.dato4{ /* COLOR Y ELEMENTOS DEL APARTADO DE VIDEOJUEGOS Y EL ARTE */
+border:4px dashed #ac5b67;  
+}
+
+
+
+
+.dato5{ /* OVALO DE RECURSOS*/
+
+    background-color:white;
+    padding:20px;
+    border-radius:20px;
+    width:500px;
+}
+
+.dato5{ /* COLOR Y ELEMENTOS DEL APARTADO DE RECURSOS */
+border:4px dashed #ac5b67; } 
+
+
+
+
+
+
+.dato6{ /* OVALO DE REFERENCIAS*/
+
+    background-color:rgb(200, 56, 56);
+    padding:20px;
+    border-radius:20px;
+    width:500px;
+}
+
+.dato6{ /* COLOR Y ELEMENTOS DE EL OVALO DEL APARTADO DE REFERENCIA */
+border:4px dashed #ac5b67; } 
+
+
+
+
+body.cuphead{
+    background-color:#b00404;
+    filter: sepia(20%);
+}
+
+
+body.cuphead .menu p{
+    background-color:#d4c0ab;
+     border:3px solid #d4c0ab;
+    color: #493661;
+}
+
+body.cuphead .menu p{
+    border-radius:0px;
+    border:4px double #493661;
+}
+
+
+body.cuphead .titulo{
+
+    background:#b00404;
+    color:#e4b950;
+    border:5px solid #b00404;
+    border-radius:10px;
+    box-shadow:5px 5px 0px #b00404;
+}
+
+
+body.cuphead .cuadro{
+    width:250px;
+}
+
+
+
+
+body.cuphead .cuphead-tecnicas{
+    background-color:#fff7d6;
+    border:4px dashed black;
+
+}
+
+body.cuphead .cuphead-ejemplo{
+    background-color:#fff7d6;
+    border:4px dashed black;
+}
+
+
+body.cuphead p{
+    color:#4a2c14;
+}
+
+body.cuphead .menu p:hover{
+    color: #af3026;
+}
+
+body.cuphead .cuphead-info, .cuphead-tecnicas, .cuphead-ejemplo{
+   display: flex;
+    flex-direction: row;
+    justify-content:space-between;
+    align-items: center;
+    gap: 20px;
+}
+
